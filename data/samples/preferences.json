@@ -1,0 +1,7 @@
+{
+  "tone": "concise",
+  "include_summary": true,
+  "section_order": ["summary", "experience", "skills", "education"],
+  "date_format": "MMM YYYY",
+  "target_length": "one_page"
+}

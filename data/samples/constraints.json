@@ -1,0 +1,11 @@
+{
+  "max_total_bullets": 8,
+  "max_bullet_chars": 180,
+  "max_summary_chars": 400,
+  "required_experience_ids": ["exp_edu_state"],
+  "forbidden_experience_ids": [],
+  "required_skills": ["Python"],
+  "required_sections": ["experience", "education"],
+  "require_source_ids": true,
+  "lock_identity_fields": true
+}

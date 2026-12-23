@@ -1,0 +1,119 @@
+{
+  "experiences": [
+    {
+      "id": "exp_work_northstar",
+      "type": "work",
+      "labels": ["backend", "python", "apis", "leadership"],
+      "title": "Senior Software Engineer",
+      "organization": "Northstar Payments",
+      "location": "Remote",
+      "start": "2021-04",
+      "end": null,
+      "bullets": [
+        {
+          "id": "bul_ns_apis",
+          "text": "Designed Python payment APIs that served 2 million requests per day.",
+          "labels": ["python", "apis", "scale"]
+        },
+        {
+          "id": "bul_ns_lead",
+          "text": "Led a team of four engineers delivering ledger reconciliation features.",
+          "labels": ["leadership"]
+        },
+        {
+          "id": "bul_ns_latency",
+          "text": "Reduced p95 API latency from 420 ms to 180 ms by adding cache layers.",
+          "labels": ["performance"]
+        }
+      ],
+      "notes": "Synthetic record for local testing. Not a real employer history."
+    },
+    {
+      "id": "exp_work_harbor",
+      "type": "work",
+      "labels": ["data", "sql", "etl"],
+      "title": "Data Engineer",
+      "organization": "Harbor Analytics",
+      "location": "Seattle, WA",
+      "start": "2018-06",
+      "end": "2021-03",
+      "bullets": [
+        {
+          "id": "bul_hb_etl",
+          "text": "Built SQL and Python ETL jobs that loaded 1.5 TB of warehouse data nightly.",
+          "labels": ["sql", "python", "etl"]
+        },
+        {
+          "id": "bul_hb_quality",
+          "text": "Added data-quality checks that cut reporting incidents by 30 percent.",
+          "labels": ["quality"]
+        }
+      ],
+      "notes": "Synthetic record for local testing."
+    },
+    {
+      "id": "exp_proj_cli",
+      "type": "project",
+      "labels": ["python", "cli", "open-source"],
+      "title": "Resume Constraint Checker",
+      "organization": "Personal project",
+      "location": null,
+      "start": "2024-02",
+      "end": "2024-05",
+      "bullets": [
+        {
+          "id": "bul_cli_rules",
+          "text": "Wrote a Python CLI that checks resume drafts against mandatory constraints.",
+          "labels": ["python", "cli"]
+        }
+      ],
+      "notes": "Synthetic project used to exercise project-type entries."
+    },
+    {
+      "id": "exp_edu_state",
+      "type": "education",
+      "labels": ["education", "computer-science"],
+      "title": "B.S. Computer Science",
+      "organization": "Lakeside State University",
+      "location": "Madison, WI",
+      "start": "2014-09",
+      "end": "2018-05",
+      "bullets": [
+        {
+          "id": "bul_edu_coursework",
+          "text": "Coursework in algorithms, databases, and distributed systems.",
+          "labels": ["computer-science"]
+        }
+      ],
+      "notes": "Mandatory education entry in the sample constraint set."
+    },
+    {
+      "id": "exp_skill_core",
+      "type": "skill",
+      "labels": ["python", "sql", "apis"],
+      "title": "Core skills",
+      "organization": "Skills inventory",
+      "location": null,
+      "start": null,
+      "end": null,
+      "bullets": [
+        {
+          "id": "bul_skill_python",
+          "text": "Python",
+          "labels": ["python"]
+        },
+        {
+          "id": "bul_skill_sql",
+          "text": "SQL",
+          "labels": ["sql"]
+        },
+        {
+          "id": "bul_skill_apis",
+          "text": "API design",
+          "labels": ["apis"]
+        }
+      ],
+      "notes": "Skill labels are inventory metadata. Later validation will look for skill text in the generated resume."
+    }
+  ]
+}
